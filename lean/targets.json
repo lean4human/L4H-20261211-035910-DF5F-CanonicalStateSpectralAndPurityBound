@@ -9,5 +9,34 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261211-035910-DF5F-CanonicalStateSpectralAndPurityBound",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "reading": {
+        "en": {
+          "statement": "Let $\\eta$ be a two-qubit density matrix with Alice marginal $\\eta_A=\\mathrm{tr}_B\\eta=I/2$, let $b_j=\\mathrm{tr}\\,\\eta(I\\otimes\\sigma_j)$ be Bob's Bloch vector and $c=|b|$. For a Hermitian two-qubit matrix $X$ put $\\Delta_B(X)=\\mathrm{tr}X^2-\\mathrm{tr}(\\mathrm{tr}_AX)^2$. Then $\\eta\\le(1-c/2)I_4$ in the Loewner order (i.e. $(1-c/2)I_4-\\eta$ is positive semidefinite) and $\\Delta_B(\\eta)\\le 1/2-c$.",
+          "title": "Canonical-state spectral and purity bound",
+          "value": "This canonical-state estimate underlies the centre-only bounds: after marginal whitening it shows that the purity-type quantity of a state (its purity minus the purity of Bob's marginal) is at most the product of one minus the squared length of Alice's Bloch vector and one half minus the length of Bob's steering-ellipsoid centre, and the spectral part gives the fully entangled fraction bound.\n\nUsing a Schmidt decomposition one isolates a leading eigenvector of the canonical state and shows that the remainder stays positive semidefinite. The remainder's trace and Bob's marginal then control the largest eigenvalue by one minus half the length of Bob's Bloch vector, and the purity-type quantity (the purity of the state minus the purity of Bob's marginal) by one half minus that length. Both boundary cases, Bob's Bloch vector of length zero (Bell states) and of length one, are consistent with the bounds."
+        },
+        "zh": {
+          "statement": "设 $\\eta$ 为两量子比特密度矩阵,其 Alice 边缘态 $\\eta_A=\\mathrm{tr}_B\\eta=I/2$;令 $b_j=\\mathrm{tr}\\,\\eta(I\\otimes\\sigma_j)$ 为 Bob 的 Bloch 向量,$c=|b|$。对 Hermite 两量子比特矩阵 $X$,记 $\\Delta_B(X)=\\mathrm{tr}X^2-\\mathrm{tr}(\\mathrm{tr}_AX)^2$。则在 Loewner 序下 $\\eta\\le(1-c/2)I_4$(即 $(1-c/2)I_4-\\eta$ 半正定),且 $\\Delta_B(\\eta)\\le 1/2-c$。",
+          "title": "规范态的谱界与纯度界",
+          "value": "该规范态估计是仅依赖中心的上界的核心:经边缘白化后,它表明态的纯度型量(态的纯度减去 Bob 边缘态的纯度)不超过「一减去 Alice 的 Bloch 向量长度的平方」与「二分之一减去 Bob 操控椭球中心的长度」的乘积;其谱部分给出完全纠缠分数的上界。\n\n利用 Schmidt 分解分离出规范态的首特征向量,并证明余项仍半正定。再由余项的迹与 Bob 的边缘态,把最大特征值控制在一减去 Bob 的 Bloch 向量长度之半,并把纯度型量(态的纯度减去 Bob 边缘态的纯度)控制在二分之一减去该长度。两种边界情形,即 Bob 的 Bloch 向量长度为零(Bell 态)与长度为一,均与这些界一致。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Haobo Ma",
+          "Wenlin Zhang"
+        ],
+        "locator": "Manuscript lines 158–160, 140–141",
+        "path": "README.md",
+        "prior_credit": "Reproved in the note by Ma and Zhang. The spectral assertion follows from Bravyi (2003), Eq. (2); the purity assertion specializes Morelli, Eltschka, Huber and Siewert (2023), Theorem 1, whose leading-eigenvector/remainder method the proof uses.",
+        "revision": "49234fd1f50f955a903ef5214a2c9b12da8738eb",
+        "sha256": "d2955a983f74f3cbb861e1c25c466a275b1e9b33706ffb71dc512fcd4b6d54c2"
+      },
+      "state": "preparing",
+      "target_digest": "0752dd02bc60d088ac899af50a314b696a381bb53f0540abbcfbab5e80180062"
+    }
+  }
 }
